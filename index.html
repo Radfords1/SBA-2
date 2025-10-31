@@ -28,9 +28,14 @@
     <h1>The Culture is Spreading</h1>
     <article id="Article">
     <h2>Our Culture protects the future by continuously honoring the past.</h2>
-    <!-- Make this a link as a call to action button or make a button -->
-     <!-- Add Aria to this -->
-    <p id="text1">Check out our previous articles.</p>
+         
+    <!-- Call to Action Button -->
+    
+     <a href="https://www.brewingindustryguide.com/the-on-ramp-our-culture-is-embedded-for-success">
+        <button>Check out a previous article</button> 
+        </a>
+<!-- Need to add Aria label here for button, ID? -->
+
   </article>
 </main class="content">
 
@@ -48,8 +53,11 @@ Our Culture Brewing has collaborated with over 15 breweries and small businesses
 <h2><underline>Services - Our Products</underline></h2>
     <p><strong>Sweet Potato Amber Ale</strong></p>
     <li><a href="#STUTS">Seeds Take Up the Soil</a></li>
-    <!-- Add Image of Beer -->
-    <img src="STUTS Can.jpg" alt="Seeds Take Up the Soil Can">
+    <!-- Reduce Image of Beer-->
+    <img src="STUTS Can1.jpg" alt="Seeds Take Up the Soil Can"
+      width="300"
+      height="200"/>
+
 </section>
 
 <!-- Needs to be a grid based layout -->
@@ -57,15 +65,16 @@ Our Culture Brewing has collaborated with over 15 breweries and small businesses
     <p><strong>Honey Wheat Ale</strong></p>
      <li><a href="#H&B">Harvest & Bloom</a></li>
     <p>Harvest & Bloom is a wheat ale where 100% of the wheat from The University of Georgia</p></p>
-    <!-- Add Image of Beer -->
-    <img src="Brian-coding.png" alt="Harvest & Bloom Honey Wheat Ale">
+    <!-- Need to reduce the size of the can -->
+    <img src="Harvest-and-Bloom.jpg" alt="Harvest & Bloom Honey Wheat Ale"
+      width="200" height="250"/>
 
-<p><strong>Franconian-style farmer's lager</strong></p>
+<p><strong>Franconian-style Farmer's Lager</strong></p>
      <li><a href="#MJF">Brew For One: MJF</a></li>
     <p>Fonio is a west African grain that is climate resilient, farmer friendly, and directly supports thousands of small farms in Africa. Working with the team at Our Culture for our third collaboration together, we are honoring this grain with a Franconian-style farmer's lager that showcases the wonderful fruity characteristics of the fonio grain. All proceeds from this project will support the Michael James Jackson Foundation to further education support and diversity in the beer industry. 
         This project truly is a beer that supports a better planet and stronger beer community, from grain to glass.</p>
-    <!-- Add Image of Beer -->
-    <img src="Fonio Can.png" alt="Fonio Lager">
+    <img src="Fonio Can.png" alt="Fonio Lager"
+    width="200" height="300"/>
 
 </section>
 
@@ -73,30 +82,38 @@ Our Culture Brewing has collaborated with over 15 breweries and small businesses
 <!-- Adding a form to practice :focus -->
 
 <form>
+ 
   <p><b>Contact Form</b>
     <input type="text" id="Contact Form" aria-describedbye="enter contact information">
 
   <!-- Trying to add label elements using aria -->
 <!-- Need to resize this to an actual form -->
 <label for="Full Name"><strong>Name:</strong></label>  
-<input type="text" id="Full Name" aria-describedbye="enter fullname-instructions">
+<input type="text1" id="Full Name" aria-describedbye="enter fullname-instructions">
 
 <label for="Email"><strong>Email:</strong></label>  
-<input type="text" id="Email" aria-describedbye="enter email">
+<input type="text2" id="Email" aria-describedbye="enter email">
 
 <label for="Subject"><strong>Subject:</strong></label>  
-<input type="text" id="Subjett" aria-describedbye="enter the subject">
+<input type="text3" id="Subjett" aria-describedbye="enter the subject">
 
 <label for="Message"><strong>Message:</strong></label>  
-<input type="text" id="Message" aria-describedbye="enter your message">
+<input type="text4" id="Message" aria-describedbye="enter your message">
 
-</label>
-<label for="Age Range"><strong>Age Range:</strong></label>
+  </label>
 </form>
 
 <footer class="site-footer">
 <!-- Add Social Media Links -->
+<a href="https://www.instagram.com/ourculturebrewing/">
+  <button><img src="IG .png" aria-describedby="Instagram page"></button>
+</a>
+  <a href="https://www.facebook.com/OurCultureBrewing">
+  <button><img src="FB.png" aria-describedby="Facebook page"></button>
+  </a>
+  <!-- Looks a bit ugly without much style -->
 
     <p>2026 Your Next Big Break Company</p>
 </footer>
 </html>
+

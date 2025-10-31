@@ -1,0 +1,59 @@
+/* All these different fonts - switched around */
+body {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Verdana, Helvetica;
+  font-size: 16px;
+  margin: 0;
+  padding: 40px 15px;
+}
+
+/* Navigation Bar */
+nav {
+position: fixed;
+top: 0;
+left: 0;
+height: 30px;
+width: 100%;
+display: flex;
+align-items: center;
+/* How do I remove the bullet points? Its not a list */
+/* Nav Bar Background Color */
+background-color: rgb(168, 173, 179);
+
+/* Bottom Border - increased the size from 1px to 3px */
+border-bottom: 2px solid rgb(12, 12, 12);
+}
+
+nav a:hover {
+color: rgb(192, 151, 15);
+font-weight: 600;
+text-decoration: none;
+}
+#STUTS a:hover 
+{
+color: rgb(133, 107, 4);
+font-weight: 700;
+text-decoration: none;
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 18px;
+  }
+}
+
+label {
+  display: block;
+  margin-top: 1em;
+}
+
+input:focus {
+  background-color: lightblue;
+}
+
+select:focus {
+  background-color: ivory;
+}
+#STUTS img {
+  width: 100px,
+  height: 100px
+}

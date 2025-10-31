@@ -3,18 +3,18 @@ Instructions
 1. Semantic HTML Structure
 Use semantic HTML elements 
 (<header>, <main>, <section>, <article>, <footer>, etc.) 
-to create a clear and meaningful structure.
+to create a clear and meaningful structure. - DONE
 
 Ensure that all content is organized hierarchically using
-proper headings (<h1>, <h2>, etc.).
+proper headings (<h1>, <h2>, etc.). - DONE 
 
 2. Responsive Design Using Flexbox and Grid
 Implement a responsive navigation bar using Flexbox 
-that adjusts to smaller screen sizes.
-Use CSS Grid to create a multi-column layout for the main content area
-that collapses to a single column on mobile devices.
-Add media queries to adjust the layout and font sizes for different screen sizes
-(e.g., 600px and 1024px breakpoints).
+that adjusts to smaller screen sizes. - In Progress
+
+Use CSS Grid to create a multi-column layout for the main content area that collapses to a single column on mobile devices. - In Progress
+
+Add media queries to adjust the layout and font sizes for different screen sizes (e.g., 600px and 1024px breakpoints). - In Progress
 
 Check on this - 
 
@@ -31,23 +31,39 @@ Ensure that all images have meaningful alt text, and decorative images use alt="
 Design forms with accessible labels and validation feedback:
 Use <label> elements associated with each form input.
 
-Add aria-describedby for additional instructions or error messages.
+Add aria-describedby for additional instructions or error messages. - DONE
 
 Ensure proper keyboard navigation and focus management for all interactive elements.
 
 4. Color Contrast and Visual Design
-Ensure text has a sufficient contrast ratio against the background (use tools like WebAIM Contrast Checker ).
-Use CSS to style focus states for interactive elements (e.g., links and buttons) to make them visible when navigated with a keyboard.
+Ensure text has a sufficient contrast ratio against the background (use tools like WebAIM Contrast Checker ). - DONE
+
+Use CSS to style focus states for interactive elements (e.g., links and buttons) to make them visible when navigated with a keyboard. - In Progress?
 
 Main Content
-Hero Section: A large, welcoming section with a background image, an attention-grabbing heading, and a call-to-action button.
+Hero Section: A large, welcoming section with a background image, an attention-grabbing heading, and a call-to-action button. - DONE
 
-About Us Section: A brief description of the company, organized using semantic tags.
+About Us Section: A brief description of the company, organized using semantic tags. - DONE?
 
 Semantic tags?
 
-Services Section: A grid-based layout that showcases different services the company offers, 
-with icons or images and 
-short descriptions.
+Services Section: A grid-based layout that showcases different services the company offers, with icons or images and short descriptions. - IN PROGRESS
 
 Contact Form: A form for users to get in touch, including fields for “Name,” “Email,” “Subject,” and “Message,” with accessible labels and ARIA attributes. - DONE
+
+A footer with copyright information, social media links, and contact details. - DONE
+
+Brief description of my project: Created a starter webpage for Our Culture Brewing
+
+How to run it:
+
+
+Reflection Questions
+What accessibility challenges did you face, and how did you address them? 
+Making sure each object/img had a aria description attached to it
+
+How did you ensure that your design was responsive and accessible to all users?
+Needed to research how I to check if your website has accessibility options and make sure it is working as it should be
+
+What tools or resources did you find most helpful during this project?
+I would have liked to use Figma more for designs and buttons here. The resource links like MDN were extremely helpful.  
